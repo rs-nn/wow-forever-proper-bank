@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Proper Bank
+## Notes: Sort the bank into named bags.
+## Author: Proper Bank
+## Version: 0.1.0
+## SavedVariables: ProperBankDB
+## SavedVariablesPerCharacter: ProperBankCharDB
+## Category: Inventory
+## AddonCompartmentFunc: ProperBank_CompartmentClick
+
+Bindings.xml
+Core.lua
+Data.lua
+UI.lua
+Settings.lua

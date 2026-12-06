@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="PROPERBANK_TOGGLE" header="PROPERBANK" category="ADDONS">
+		ProperBank_Toggle()
+	</Binding>
+</Bindings>
